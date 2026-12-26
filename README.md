@@ -1,8 +1,5 @@
 # Farm-to-Table E-commerce Website
 
-Developer:
-- Full Stack: ADITI MANIKANTAN
-
 ![Farm-to-Table landing page](public/landing.png)
 
 ## Project Overview
